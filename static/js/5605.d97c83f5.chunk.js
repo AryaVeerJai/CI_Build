@@ -1,2 +1,0 @@
-"use strict";(self.webpackChunkcarbon_intelligence_msme=self.webpackChunkcarbon_intelligence_msme||[]).push([[5605],{45605:(e,s,c)=>{c.r(s),c.d(s,{default:()=>t});c(65043);var l=c(73216),n=c(70579);const t=()=>(0,n.jsx)(l.C5,{to:"/#free-tools",replace:!0})}}]);
-//# sourceMappingURL=5605.d97c83f5.chunk.js.map
